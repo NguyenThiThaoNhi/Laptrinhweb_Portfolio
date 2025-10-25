@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Portfolio</title>
+
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="icon" href="./assets/rocket-icon.ico" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!--------------- Header (Navbar + Banner) ----------------->
+    <header class="header" id="home">
+      <nav class="navbar">
+        <input type="checkbox" id="menu-toggle" />
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
+        <div class="navbar__logo">Nhi</div>
+          <ul class="navbar__links">
+            <li><a href="#home">Trang chủ</a></li>
+            <li><a href="#about">Thông tin</a></li>
+            <li><a href="#gallery">Bộ sưu tập</a></li>
+            <li><a href="#goals">Mục tiêu & Sở thích</a></li>
+            <li><a href="#skills">Ngôn ngữ & Kỹ năng</a></li>
+            <li><a href="#projects">Dự án</a></li>
+            <li><a href="#contact">Liên hệ</a></li>
+          </ul>
+
+  <!-- Overlay mờ nền -->
+  <div class="navbar__overlay"></div>
+</nav>
+
+      <div class="banner container">
+        <div class="banner__content">
+          <h1 class="typing">
+            Xin chào, mình là <span>Nguyễn Thị Thảo Nhi</span>
+          </h1>
+          <p>
+            sinh viên năm 3 ngành Công nghệ thông tin trường Đại học Giao thông
+            Vận tải. Mình có niềm đam mê với công việc lập trình và vô cùng yêu
+            thích việc tạo ra các trang web và ứng dụng di động hiện đại, có
+            tính ứng dụng cao.
+          </p>
+        </div>
+        <div class="banner__image"></div>
+      </div>
+    </header>
+
+    <!---------------------------------
+      About Me - Giới Thiệu Bản Thân
+    ----------------------------------->
+    <section id="about" class="aboutMe__section">
+      <!-- Hình động 2 bên -->
+      <img src="./assets/rocket-icon.svg" alt="rocket icon" />
+      <img src="./assets/laptop-icon.svg" alt="laptop icon" />
+
+      <!-- Nội dung chính -->
+      <div class="aboutMe__container">
+        <div class="aboutMe__content_container">
+          <h1 class="section__title">Thông tin cá nhân</h1>
+
+          <div class="aboutMe__info">
+            <p class="fullname">
+              <strong>Họ và tên:</strong> Nguyễn Thị Thảo Nhi</strong>
+            </p>
+            <p><strong>Ngày sinh:</strong> 26/12/2005</p>
+            <p><strong>Nơi sinh:</strong> Gia Lai</p>
+            <p><strong>Hiện đang sinh sống tại:</strong> TP. Hồ Chí Minh</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Gallery - Bộ Sưu Tập 
+    ----------------------------------->
+    <section id="gallery" class="gallery__section">
+      <div class="container">
+        <div class="section__header">
+          <h1 class="section__title">Bộ Sưu Tập </h1>
+          <p class="section__description">
+            Một vài hình ảnh ghi lại những khoảnh khắc đáng nhớ trong cuộc sống của mình.
+          </p>
+        </div>
+
+        <div class="aboutMe__gallery">
+          <div class="gallery__item">
+            <img src="./assets/gallery1.jpg" alt="Ảnh 1" />
+          </div>
+          <div class="gallery__item">
+            <img src="./assets/gallery2.jpg" alt="Ảnh 2" />
+          </div>
+          <div class="gallery__item">
+            <img src="./assets/gallery3.jpg" alt="Ảnh 3" />
+          </div>
+          <div class="gallery__item">
+            <img src="./assets/gallery4.jpg" alt="Ảnh 4" />
+          </div>
+          <div class="gallery__item">
+            <img src="./assets/gallery5.jpg" alt="Ảnh 5" />
+          </div>
+          <div class="gallery__item">
+            <img src="./assets/gallery6.jpg" alt="Ảnh 6" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Sở thích và mục tiêu nghề nghiệp
+    ----------------------------------->
+    <section id="goals" class="goals__container">
+      <div class="goals__grid_container">
+        <!-- Mục tiêu nghề nghiệp -->
+        <div class="goals__grid_item goals__career">
+          <div class="goals__grid_item_header">
+            <h2>Mục tiêu nghề nghiệp</h2>
+            <p>
+              Trở thành một lập trình viên front-end chuyên nghiệp, có khả năng
+              xây dựng giao diện web sáng tạo, thân thiện và hiệu quả. Không
+              ngừng học hỏi công nghệ mới để phát triển kỹ năng, đóng góp cho
+              những dự án thực tế và hướng tới vị trí full-stack developer trong
+              tương lai.
+            </p>
+          </div>
+        </div>
+
+        <!-- Sở thích cá nhân -->
+        <div class="goals__grid_item goals__hobbies">
+          <div class="goals__grid_item_header">
+            <h2>Sở thích cá nhân</h2>
+            <ul class="hobbies__list">
+              <li>🎵 Chơi đàn piano và nghe nhạc lo-fi</li>
+              <li>📷 Chụp ảnh, ghi lại khoảnh khắc đời thường</li>
+              <li>🎮 Tham gia các trò chơi logic hoặc lập trình</li>
+              <li>📚 Đọc sách và khám phá các công nghệ mới</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Skills - Kỹ Năng
+    ----------------------------------->
+    <section id="skills" class="skills__section">
+      <div class="container skills__container">
+        <!-- header -->
+        <div class="section__header">
+          <h1 class="section__title">Ngôn ngữ và kĩ năng</h1>
+          <p class="section__description">
+            Là một sinh viên năm 3 mình có nền tảng vững chắc
+            về các framework front-end như React, HTML/CSS...
+          </p>
+        </div>
+
+        <!-- grid -->
+        <div class="skills__grid_container">
+          <!-- grid item 1 -->
+          <div class="skills__grid_item"></div>
+
+          <!-- grid item 2 -->
+          <div class="skills__grid_item">
+            <div class="skills__grid_item_header">
+              <div>
+                <img src="./assets/check-icon.svg" alt="check-icon" />
+                <h2>Ngôn ngữ</h2>
+              </div>
+              <p>
+                Sử dụng thành thạo các ngôn ngữ lập trình web hiện đại để phát
+                triển những ứng dụng tương tác, tối ưu trải nghiệm người dùng và
+                đảm bảo mã nguồn rõ ràng, dễ mở rộng.
+              </p>
+            </div>
+
+            <!-- skill logos -->
+            <div>
+              <!-- list 1 -->
+              <div class="icons-list-wrapper">
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="github icon" />
+                    <span>github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="CSS icon" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="nodejs icon" />
+                    <span>node js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="html icon" />
+                    <span>html</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>react</span>
+                  </div>
+                </div>
+
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="github icon" />
+                    <span>github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="CSS icon" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="nodejs icon" />
+                    <span>node js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="html icon" />
+                    <span>html</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>react</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- list 2 -->
+              <div class="icons-list-wrapper">
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="github icon" />
+                    <span>github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="CSS icon" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="nodejs icon" />
+                    <span>node js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="html icon" />
+                    <span>html</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>react</span>
+                  </div>
+                </div>
+
+                <div class="icons-list">
+                  <div class="icon-badges">
+                    <img src="./assets/icons/C.svg" alt="C icon" />
+                    <span>C</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/github.svg" alt="github icon" />
+                    <span>github</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/css.svg" alt="CSS icon" />
+                    <span>CSS</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/node-js.svg" alt="nodejs icon" />
+                    <span>node js</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/html.svg" alt="html icon" />
+                    <span>html</span>
+                  </div>
+                  <div class="icon-badges">
+                    <img src="./assets/icons/react.svg" alt="react icon" />
+                    <span>react</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- grid item 3 -->
+          <div class="skills__grid_item">
+            <div class="skills__grid_item_header">
+              <div>
+                <img src="./assets/check-icon.svg" alt="check icon" />
+                <h2>Kỹ Năng</h2>
+              </div>
+              <p>
+                Sở hữu khả năng giao tiếp và làm việc nhóm hiệu quả, tư duy giải
+                quyết vấn đề linh hoạt cùng tinh thần chủ động học hỏi, thích
+                nghi nhanh với mọi môi trường làm việc.
+              </p>
+            </div>
+
+            <div class="softSkills__container">
+              <div class="softSkills_badge">
+                <p>Giao tiếp chuyên nghiệp</p>
+              </div>
+              <div class="softSkills_badge">
+                <p>Quản lý thời gian hiệu quả</p>
+              </div>
+              <div class="softSkills_badge">
+                <p>Đáng tin cậy</p>
+              </div>
+              <div class="softSkills_badge">
+                <p>Ham học hỏi</p>
+              </div>
+
+              <div class="softSkills__book_icons">
+                <img src="./assets/closed-book.svg" alt="closed book icon" />
+                <img src="./assets/closed-book.svg" alt="closed book icon" />
+                <img src="./assets/closed-book.svg" alt="closed book icon" />
+                <img src="./assets/closed-book.svg" alt="closed book icon" />
+              </div>
+            </div>
+          </div>
+
+          <!-- grid item 4 -->
+          <div class="skills__grid_item"></div>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Chứng chỉ - Giải thưởng
+    ----------------------------------->
+    <section id="certificates" class="certificates">
+      <div class="certificates__container">
+        <div class="certificates__header">
+          <h2 class="certificates__title">🎖️ Chứng Chỉ & Giải Thưởng</h2>
+          <p class="certificates__subtitle">
+            Thành tích trong quá trình học tập và hoạt động cá nhân.
+          </p>
+        </div>
+
+        <div class="certificates__empty">
+          Hiện tại mình chưa có chứng chỉ hoặc giải thưởng nào, nhưng mình luôn
+          nỗ lực học hỏi để đạt được trong tương lai.
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Projects - Dự Án
+    ----------------------------------->
+    <section id="projects" class="projects__section">
+      <div class="container projects_container">
+        <!-- header -->
+        <div class="section__header">
+          <h1 class="section__title">Dự Án</h1>
+          <p class="section__description">
+            Mặc dù hiện tại mình chỉ mới thực hiện một dự án, nhưng đây là bước
+            khởi đầu quan trọng giúp mình củng cố kỹ năng và phát triển tư duy
+            sáng tạo. Mình vẫn sẽ tiếp tục nỗ lực để thực hiện thêm nhiều dự án
+            hơn trong tương lai.
+          </p>
+        </div>
+
+        <!-- cards -->
+        <div class="projects__cards_container">
+          <a
+            href="https://github.com/NhomLapTrinhWeb/XayDungPortfolio/tree/main/members/Nhi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="projects_cards">
+              <div class="projects__cards_wrapper">
+                <img
+                  src="./assets/project1.jpg"
+                  alt="project1"
+                  class="projects__cards_img"
+                />
+              </div>
+              <div class="projects__cards_titles">
+                <h4>Dự án</h4>
+                <h3>Portfolio</h3>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!---------------------------------
+      Footer - Liên Hệ
+    ----------------------------------->
+    <section id="contact" class="footer__section">
+      <!-- Hình động trái/phải -->
+      <img
+        src="./assets/graduation-cap-icon.svg"
+        alt="Graduation Cap"
+        class="footer__img footer__img--left"
+      />
+      <img
+        src="./assets/tree-icon.svg"
+        alt="Tree Icon"
+        class="footer__img footer__img--right"
+      />
+
+      <!-- Nội dung chính -->
+      <div class="footer__container">
+        <div class="footer__content_container">
+          <h2 class="footer__title">Ready to make something amazing?</h2>
+
+          <div class="footer__contact">
+            <p>📞 0828894002</p>
+            <p>✉️ nhi13260612@gmail.com</p>
+          </div>
+
+          <div class="footer__socials">
+            <a
+              href="https://github.com/NguyenThiThaoNhi"
+              target="_blank"
+              aria-label="GitHub"
+            >
+              <img src="./assets/github.png" alt="GitHub" />
+            </a>
+            <a
+              href="https://www.facebook.com/nguyen.thi.thao.nhi.358656"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <img src="./assets/facebook.png" alt="Facebook" />
+            </a>
+            <a
+              href="https://www.instagram.com/nhi13260612/"
+              target="_blank"
+              aria-label="Instagram"
+            >
+              <img src="./assets/instagram.png" alt="Instagram" />
+            </a>
+          </div>
+
+          <p class="footer__copyright">© NguyenThiThaoNhi</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
